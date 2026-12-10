@@ -1,0 +1,54 @@
+name: Payments-Grade Wallet Ledger CI
+
+on:
+  push:
+    paths:
+      - "payments-wallet-ledger/**"
+      - ".github/workflows/payments-wallet-ledger-ci.yml"
+  pull_request:
+    paths:
+      - "payments-wallet-ledger/**"
+      - ".github/workflows/payments-wallet-ledger-ci.yml"
+
+jobs:
+  test-and-verify:
+    runs-on: ubuntu-latest
+
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_DB: wallet_ledger
+          POSTGRES_USER: wallet
+          POSTGRES_PASSWORD: wallet_secret
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          java-version: "21"
+          distribution: "temurin"
+          cache: "maven"
+          cache-dependency-path: "payments-wallet-ledger/pom.xml"
+
+      - name: Run unit, MockMvc, and PostgreSQL integration tests (stampede, idempotency, reconciliation, prompt-injection)
+        working-directory: payments-wallet-ledger
+        env:
+          TEST_PG_URL: jdbc:postgresql://localhost:5432/wallet_ledger
+          TEST_PG_USER: wallet
+          TEST_PG_PASSWORD: wallet_secret
+        run: mvn -B test
+
+      - name: Validate Docker Compose configuration
+        working-directory: payments-wallet-ledger
+        run: docker compose config -q

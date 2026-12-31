@@ -1,0 +1,18 @@
+{
+  "protocolVersion": "2024-11-05",
+  "filesystem_server": {
+    "name": "resume-filesystem-mcp",
+    "version": "1.0.0",
+    "resumes_dir": "../rag-profile-matching/resumes",
+    "output_dir": "output",
+    "allowed_extensions": [".pdf", ".txt", ".docx", ".md", ".json"],
+    "blocked_filenames": [".env", ".env.local"],
+    "max_batch_workers": 6
+  },
+  "analytics_db_server": {
+    "name": "hiring-analytics-db-mcp",
+    "version": "1.0.0",
+    "db_path": "output/hiring_tracker.db"
+  }
+}
+

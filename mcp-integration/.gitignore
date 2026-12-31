@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Generated caches, DBs & runtime artifacts
+chroma_db/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+venv/
+.venv/
+output/*.db
+output/watch_test/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+

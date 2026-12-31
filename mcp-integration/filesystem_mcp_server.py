@@ -532,7 +532,11 @@ class FilesystemMCPServer:
             return _jsonrpc_error(req_id, ERR_INTERNAL, f"Internal server error: {exc}")
 
     def serve_stdio(self) -> None:
-        """Run the MCP JSON-RPC 2.0 loop over stdin/stdout."""
+        """Run the MCP JSON-RPC 2.0 loop over stdin/stdout (UTF-8 safe on Windows)."""
+        if hasattr(sys.stdin, "reconfigure"):
+            sys.stdin.reconfigure(encoding="utf-8")
+        if hasattr(sys.stdout, "reconfigure"):
+            sys.stdout.reconfigure(encoding="utf-8")
         for raw_line in sys.stdin:
             line = raw_line.strip()
             if not line:
@@ -541,13 +545,13 @@ class FilesystemMCPServer:
                 request = json.loads(line)
             except json.JSONDecodeError as exc:
                 resp = _jsonrpc_error(None, ERR_PARSE, f"Parse error: {exc}")
-                sys.stdout.write(json.dumps(resp) + "\n")
+                sys.stdout.write(json.dumps(resp, ensure_ascii=True) + "\n")
                 sys.stdout.flush()
                 continue
 
             response = self.handle_request(request)
             if response is not None:
-                sys.stdout.write(json.dumps(response, ensure_ascii=False) + "\n")
+                sys.stdout.write(json.dumps(response, ensure_ascii=True) + "\n")
                 sys.stdout.flush()
 
 

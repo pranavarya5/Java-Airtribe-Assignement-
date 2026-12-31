@@ -8,6 +8,7 @@ and exposes clean helper methods for tool & resource discovery and execution.
 from __future__ import annotations
 
 import json
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -33,6 +34,7 @@ class MCPStdioClient:
             return self.server_info
 
         cmd = [sys.executable, "-u", str(self.server_script), *self.extra_args]
+        env = {**os.environ, "PYTHONUTF8": "1", "PYTHONIOENCODING": "utf-8"}
         self._proc = subprocess.Popen(
             cmd,
             stdin=subprocess.PIPE,
@@ -40,6 +42,7 @@ class MCPStdioClient:
             stderr=subprocess.PIPE,
             text=True,
             encoding="utf-8",
+            env=env,
             bufsize=1,
             cwd=str(PROJECT_DIR),
         )

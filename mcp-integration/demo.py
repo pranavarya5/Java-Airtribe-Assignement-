@@ -52,7 +52,7 @@ def main(argv: list[str] | None = None) -> int:
 
     # Step 1: Overview
     _banner(
-        "STEP 1/6",
+        "STEP 1/5",
         "Milestone 4: MCP Integration — Architecture Overview",
         "Zero direct file I/O in agent  |  2 JSON-RPC 2.0 MCP Servers (Filesystem + SQLite DB)",
     )
@@ -62,14 +62,14 @@ def main(argv: list[str] | None = None) -> int:
     _pause(4.0, args.fast)
 
     # Step 2: Automated tests
-    _banner("STEP 2/6", "Automated Test Suite (pytest -v)", "Testing JSON-RPC 2.0 compliance, errors, watch, batch & Multi-MCP agent")
+    _banner("STEP 2/5", "Automated Test Suite (pytest -v)", "Testing JSON-RPC 2.0 compliance, errors, watch, batch & Multi-MCP agent")
     res = subprocess.run([sys.executable, "-m", "pytest", "-v"], cwd=str(PROJECT_DIR), check=False)
     if res.returncode != 0:
         return res.returncode
     _pause(4.0, args.fast)
 
     # Step 3: Raw MCP protocol discovery & error handling
-    _banner("STEP 3/6", "MCP Server Handshake, Resource Discovery & Error Codes", "Live stdio JSON-RPC 2.0 communication with both MCP servers")
+    _banner("STEP 3/5", "MCP Server Handshake, Resource Discovery & Error Codes", "Live stdio JSON-RPC 2.0 communication with both MCP servers")
     with MultiMCPClient(db_path=PROJECT_DIR / "output" / "demo_tracker.db") as mcp:
         print("filesystem-mcp info:", json.dumps(mcp.filesystem.server_info.get("serverInfo"), indent=2))
         print("filesystem-mcp tools:", [t["name"] for t in mcp.filesystem.list_tools()])
@@ -81,7 +81,7 @@ def main(argv: list[str] | None = None) -> int:
         _pause(5.0, args.fast)
 
         # Step 4: New MCP Capabilities (watch_directory + batch_process)
-        _banner("STEP 4/6", "New MCP Capabilities: watch_directory() & batch_process()", "Live new-file event detection + parallel keyword search across 32 resumes")
+        _banner("STEP 4/5", "New MCP Capabilities: watch_directory() & batch_process()", "Live new-file event detection + parallel keyword search across 32 resumes")
         with tempfile.TemporaryDirectory() as tmpdir:
             mcp.filesystem.call_tool("watch_directory", {"directory": tmpdir, "reset_baseline": True})
             f = Path(tmpdir) / "resume_jordan_blake.txt"
@@ -97,7 +97,7 @@ def main(argv: list[str] | None = None) -> int:
         _pause(5.0, args.fast)
 
     # Step 5: Refactored Multi-MCP LangGraph Agent
-    _banner("STEP 5/6", "Refactored LangGraph Agent (Multi-MCP End-to-End)", "Uses filesystem-mcp for I/O + analytics-db-mcp for SQLite persistence")
+    _banner("STEP 5/5", "Refactored LangGraph Agent (Multi-MCP End-to-End)", "Uses filesystem-mcp for I/O + analytics-db-mcp for SQLite persistence")
     with MCPProfileMatchingAgent(db_path=PROJECT_DIR / "output" / "demo_tracker.db") as agent:
         for q in (
             "Senior Python Backend Engineer with 5+ years experience in Python, FastAPI, PostgreSQL, Docker",

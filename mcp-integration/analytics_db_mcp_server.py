@@ -267,6 +267,10 @@ class AnalyticsDBMCPServer:
             return _err(req_id, ERR_INTERNAL, f"Internal error: {exc}")
 
     def serve_stdio(self) -> None:
+        if hasattr(sys.stdin, "reconfigure"):
+            sys.stdin.reconfigure(encoding="utf-8")
+        if hasattr(sys.stdout, "reconfigure"):
+            sys.stdout.reconfigure(encoding="utf-8")
         for raw_line in sys.stdin:
             line = raw_line.strip()
             if not line:
@@ -274,12 +278,12 @@ class AnalyticsDBMCPServer:
             try:
                 req = json.loads(line)
             except json.JSONDecodeError as exc:
-                sys.stdout.write(json.dumps(_err(None, ERR_PARSE, f"Parse error: {exc}")) + "\n")
+                sys.stdout.write(json.dumps(_err(None, ERR_PARSE, f"Parse error: {exc}"), ensure_ascii=True) + "\n")
                 sys.stdout.flush()
                 continue
             resp = self.handle_request(req)
             if resp is not None:
-                sys.stdout.write(json.dumps(resp) + "\n")
+                sys.stdout.write(json.dumps(resp, ensure_ascii=True) + "\n")
                 sys.stdout.flush()
 
 

@@ -1,0 +1,119 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 1631 >>
+stream
+BT
+50 755 Td
+/F2 12 Tf
+(Fatima Al-Mansoor) Tj
+0 -15 Td
+/F2 11 Tf
+(Senior Cloud / SRE Engineer) Tj
+0 -15 Td
+/F1 10 Tf
+(Email: fatima.al.mansoor@example.com | Location: Abu Dhabi, UAE | Experience: 6 years) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F2 11 Tf
+(PROFESSIONAL SUMMARY) Tj
+0 -15 Td
+/F1 10 Tf
+(Senior SRE and cloud engineer with 6 years of experience managing AWS and GCP) Tj
+0 -15 Td
+/F1 10 Tf
+(Kubernetes platforms, Terraform automation, CI/CD pipelines, and observability.) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F2 11 Tf
+(TECHNICAL SKILLS) Tj
+0 -15 Td
+/F1 10 Tf
+(- Cloud: AWS, GCP) Tj
+0 -15 Td
+/F1 10 Tf
+(- Platform: Kubernetes, Terraform, Docker, Helm, CI/CD, GitHub Actions, Linux) Tj
+0 -15 Td
+/F1 10 Tf
+(- Monitoring & Code: Prometheus, Grafana, Python, Bash) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F2 11 Tf
+(WORK EXPERIENCE) Tj
+0 -15 Td
+/F2 11 Tf
+(Senior SRE | OasisBank Cloud \(2022 - Present\)) Tj
+0 -15 Td
+/F1 10 Tf
+(- Maintained 99.99% availability across multi-AZ Kubernetes clusters using Terraform) Tj
+0 -15 Td
+/F1 10 Tf
+(  and Argo CD.) Tj
+0 -15 Td
+/F1 10 Tf
+(- Automated compliance scanning and secrets rotation inside GitHub Actions CI/CD.) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F2 11 Tf
+(Cloud Engineer | SkyLink Data \(2019 - 2022\)) Tj
+0 -15 Td
+/F1 10 Tf
+(- Provisioned AWS VPCs, RDS, and EKS infrastructure using Terraform and Ansible.) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F2 11 Tf
+(EDUCATION) Tj
+0 -15 Td
+/F1 10 Tf
+(B.Sc. in Computer Engineering, Khalifa University \(2019\)) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F2 11 Tf
+(CERTIFICATIONS) Tj
+0 -15 Td
+/F1 10 Tf
+(CKA, HashiCorp Terraform Associate) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000001949 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2085
+%%EOF

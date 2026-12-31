@@ -1,0 +1,20 @@
+Chloe Bennett
+Frontend Engineer (React & Design Systems)
+Email: chloe.bennett@example.com | Location: Seattle, WA | Experience: 4 years
+
+PROFESSIONAL SUMMARY
+UI engineer with 4 years of experience creating polished design systems, dashboards, and responsive SPAs using React, TypeScript, Tailwind CSS, and Cypress.
+
+TECHNICAL SKILLS
+- Languages: TypeScript, JavaScript, HTML, CSS
+- Frontend: React, Next.js, Tailwind CSS, Jest, Cypress, Figma
+
+WORK EXPERIENCE
+Frontend Engineer | CanvasCloud (2022 - Present)
+- Engineered dark/light themeable design system components in React, TypeScript, and Storybook.
+
+UI Developer | BrightWeb (2021 - 2022)
+- Implemented analytics widgets and WCAG AA accessibility compliance.
+
+EDUCATION
+B.S. in Human-Computer Interaction, University of Washington (2021)

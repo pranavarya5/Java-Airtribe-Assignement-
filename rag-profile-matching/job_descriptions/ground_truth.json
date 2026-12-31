@@ -1,0 +1,100 @@
+[
+  {
+    "id": "jd_senior_python_backend",
+    "title": "Senior Python Backend Engineer",
+    "filepath": "job_descriptions/jd_senior_python_backend.txt",
+    "must_have_skills": [
+      "Python",
+      "FastAPI"
+    ],
+    "min_experience_years": 5,
+    "relevant_candidates": [
+      "John Doe",
+      "Ananya Sharma",
+      "Marcus Wright",
+      "Priya Nair"
+    ]
+  },
+  {
+    "id": "jd_ml_data_scientist",
+    "title": "Senior Machine Learning / AI Scientist",
+    "filepath": "job_descriptions/jd_ml_data_scientist.txt",
+    "must_have_skills": [
+      "Python",
+      "Machine Learning"
+    ],
+    "min_experience_years": 4,
+    "relevant_candidates": [
+      "Jane Smith",
+      "Rohan Mehta",
+      "Elena Rostova",
+      "Kevin Okafor",
+      "Mei-Ling Zhao"
+    ]
+  },
+  {
+    "id": "jd_fullstack_engineer",
+    "title": "Full Stack Engineer (React & Backend)",
+    "filepath": "job_descriptions/jd_fullstack_engineer.txt",
+    "must_have_skills": [
+      "React",
+      "TypeScript"
+    ],
+    "min_experience_years": 3,
+    "relevant_candidates": [
+      "Priya Nair",
+      "Lucas Meyer",
+      "Aisha Rahman",
+      "Diego Morales",
+      "Hannah Lee"
+    ]
+  },
+  {
+    "id": "jd_devops_cloud_engineer",
+    "title": "Lead DevOps / Cloud Platform Engineer",
+    "filepath": "job_descriptions/jd_devops_cloud_engineer.txt",
+    "must_have_skills": [
+      "Kubernetes",
+      "Terraform",
+      "AWS"
+    ],
+    "min_experience_years": 5,
+    "relevant_candidates": [
+      "Michael Chen",
+      "Fatima Al-Mansoor",
+      "Vikram Desai",
+      "Claire Dubois"
+    ]
+  },
+  {
+    "id": "jd_java_fintech_backend",
+    "title": "Java Backend Engineer (Fintech)",
+    "filepath": "job_descriptions/jd_java_fintech_backend.txt",
+    "must_have_skills": [
+      "Java",
+      "Spring Boot",
+      "Kafka"
+    ],
+    "min_experience_years": 3,
+    "relevant_candidates": [
+      "David Kim",
+      "Karthik Rao",
+      "Sara Lindqvist",
+      "Aditya Verma",
+      "Giulia Ferrari"
+    ]
+  },
+  {
+    "id": "jd_qa_automation_engineer",
+    "title": "QA Automation Engineer (Python)",
+    "filepath": "job_descriptions/jd_qa_automation_engineer.txt",
+    "must_have_skills": [
+      "Python",
+      "Pytest"
+    ],
+    "min_experience_years": 2,
+    "relevant_candidates": [
+      "Emily Brooks"
+    ]
+  }
+]

@@ -1,0 +1,18 @@
+Ryan Callahan
+Cloud Operations Engineer
+Email: ryan.callahan@example.com | Location: Atlanta, GA | Experience: 3 years
+
+PROFESSIONAL SUMMARY
+Cloud operations engineer with 3 years of experience supporting AWS EC2/RDS workloads, Docker containers, Linux servers, and Jenkins CI/CD jobs.
+
+TECHNICAL SKILLS
+- Cloud: AWS, Linux
+- DevOps: Docker, Jenkins, CI/CD, Bash, Terraform
+- Monitoring: Grafana, Prometheus
+
+WORK EXPERIENCE
+Cloud Ops Engineer | MetroLogistics (2023 - Present)
+- Maintained AWS cloud infrastructure, automated server patching with Bash, and monitored uptime in Grafana.
+
+EDUCATION
+B.S. in Information Technology, Georgia State University (2022)

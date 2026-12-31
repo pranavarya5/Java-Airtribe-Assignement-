@@ -1,0 +1,113 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 1576 >>
+stream
+BT
+50 755 Td
+/F2 12 Tf
+(Karthik Rao) Tj
+0 -15 Td
+/F2 11 Tf
+(Lead Java Microservices Architect) Tj
+0 -15 Td
+/F1 10 Tf
+(Email: karthik.rao@example.com | Location: Hyderabad, India | Experience: 8 years) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F2 11 Tf
+(PROFESSIONAL SUMMARY) Tj
+0 -15 Td
+/F1 10 Tf
+(Lead Java backend architect with 8 years of experience designing scalable banking and) Tj
+0 -15 Td
+/F1 10 Tf
+(payments platforms using Java, Spring Boot, Kafka, PostgreSQL, and Kubernetes.) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F2 11 Tf
+(TECHNICAL SKILLS) Tj
+0 -15 Td
+/F1 10 Tf
+(- Languages: Java, SQL, Kotlin) Tj
+0 -15 Td
+/F1 10 Tf
+(- Backend: Spring Boot, Spring Security, Hibernate, REST API, Kafka, JUnit) Tj
+0 -15 Td
+/F1 10 Tf
+(- Infrastructure: PostgreSQL, Redis, Docker, Kubernetes, AWS, Jenkins) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F2 11 Tf
+(WORK EXPERIENCE) Tj
+0 -15 Td
+/F2 11 Tf
+(Lead Java Engineer | FinServe Global \(2021 - Present\)) Tj
+0 -15 Td
+/F1 10 Tf
+(- Architected real-time UPI/ACH payment switch in Java 21, Spring Boot, and Apache) Tj
+0 -15 Td
+/F1 10 Tf
+(  Kafka.) Tj
+0 -15 Td
+/F1 10 Tf
+(- Designed distributed tracing and circuit-breaker resilience across 25 microservices.) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F2 11 Tf
+(Senior Software Engineer | PayMatrix \(2018 - 2021\)) Tj
+0 -15 Td
+/F1 10 Tf
+(- Scaled Spring Boot settlement APIs deployed on Kubernetes with PostgreSQL) Tj
+0 -15 Td
+/F1 10 Tf
+(  partitioning.) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F2 11 Tf
+(EDUCATION) Tj
+0 -15 Td
+/F1 10 Tf
+(B.Tech in Computer Science, IIIT Hyderabad \(2018\)) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000001894 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2030
+%%EOF

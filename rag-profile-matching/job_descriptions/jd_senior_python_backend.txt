@@ -1,0 +1,11 @@
+Senior Python Backend Engineer
+Requirements:
+- 5+ years of backend software engineering experience.
+- Strong proficiency in Python, FastAPI or Django, and designing scalable REST APIs.
+- Experience with PostgreSQL, Redis, Docker, and cloud deployment on AWS.
+- Familiarity with asynchronous workers, Kafka/RabbitMQ, and automated Pytest CI/CD.
+
+Responsibilities:
+- Architect high-availability Python microservices and data ingestion pipelines.
+- Optimize API latency, database indexing, and observability.
+- Mentor junior engineers and uphold clean code and testing standards.

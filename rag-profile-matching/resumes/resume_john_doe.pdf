@@ -1,0 +1,131 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 1956 >>
+stream
+BT
+50 755 Td
+/F2 12 Tf
+(John Doe) Tj
+0 -15 Td
+/F2 11 Tf
+(Senior Python Backend Engineer) Tj
+0 -15 Td
+/F1 10 Tf
+(Email: john.doe@example.com | Location: Austin, TX | Experience: 7 years) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F2 11 Tf
+(PROFESSIONAL SUMMARY) Tj
+0 -15 Td
+/F1 10 Tf
+(Senior backend engineer with 7 years of experience building scalable REST APIs,) Tj
+0 -15 Td
+/F1 10 Tf
+(distributed microservices, and data pipelines in Python, FastAPI, PostgreSQL, and AWS.) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F2 11 Tf
+(TECHNICAL SKILLS) Tj
+0 -15 Td
+/F1 10 Tf
+(- Languages: Python, SQL, Go, Bash) Tj
+0 -15 Td
+/F1 10 Tf
+(- Frameworks: FastAPI, Django, Flask, SQLAlchemy, Pytest) Tj
+0 -15 Td
+/F1 10 Tf
+(- Data & Cloud: PostgreSQL, Redis, Kafka, AWS, Docker, Kubernetes) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F2 11 Tf
+(WORK EXPERIENCE) Tj
+0 -15 Td
+/F2 11 Tf
+(Senior Backend Engineer | CloudScale Inc. \(2022 - Present\)) Tj
+0 -15 Td
+/F1 10 Tf
+(- Architected Python/FastAPI billing microservices handling 1.5M daily requests at) Tj
+0 -15 Td
+/F1 10 Tf
+(  99.98% uptime.) Tj
+0 -15 Td
+/F1 10 Tf
+(- Cut p95 latency from 420ms to 110ms using Redis caching and PostgreSQL composite) Tj
+0 -15 Td
+/F1 10 Tf
+(  indexing.) Tj
+0 -15 Td
+/F1 10 Tf
+(- Mentored 5 backend engineers and standardized automated Pytest CI pipelines on) Tj
+0 -15 Td
+/F1 10 Tf
+(  GitHub Actions.) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F2 11 Tf
+(Backend Engineer | FinPulse Analytics \(2019 - 2022\)) Tj
+0 -15 Td
+/F1 10 Tf
+(- Built high-volume ETL pipelines in Python, Airflow, and AWS S3 processing 60GB/day.) Tj
+0 -15 Td
+/F1 10 Tf
+(- Containerized services with Docker and deployed to AWS ECS with Terraform.) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F2 11 Tf
+(EDUCATION) Tj
+0 -15 Td
+/F1 10 Tf
+(B.S. in Computer Science, University of Texas at Austin \(2019\)) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F2 11 Tf
+(CERTIFICATIONS) Tj
+0 -15 Td
+/F1 10 Tf
+(AWS Certified Solutions Architect - Associate) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000002274 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2410
+%%EOF

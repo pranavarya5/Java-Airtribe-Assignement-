@@ -1,0 +1,11 @@
+Senior Machine Learning / AI Scientist
+Requirements:
+- 4+ years of hands-on Machine Learning and Data Science experience.
+- Expertise in Python, PyTorch, NLP, LLM/RAG architectures, and Scikit-learn.
+- Experience deploying ML models with MLflow, Docker, FastAPI, or vector databases (ChromaDB).
+- Strong SQL and experimentation background.
+
+Responsibilities:
+- Build semantic search, RAG, and predictive modeling pipelines in production.
+- Track model accuracy, retrieval precision, and inference latency.
+- Partner with backend teams to ship scalable AI services.

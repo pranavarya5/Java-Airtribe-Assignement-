@@ -1,0 +1,469 @@
+{
+  "embedder": "chroma-minilm-l6-v2",
+  "build_stats": {
+    "resumes_indexed": 32,
+    "chunks_indexed": 145,
+    "embedding_provider": "chroma-minilm-l6-v2",
+    "embedding_dim": 384,
+    "embed_time_ms": 12261.7,
+    "total_build_time_ms": 13727.73,
+    "collection_name": "resumes_rag"
+  },
+  "num_resumes": 32,
+  "num_chunks": 145,
+  "num_jds": 6,
+  "comparisons": {
+    "Semantic Only": {
+      "mode": "semantic",
+      "alpha": 0.6,
+      "use_filters": false,
+      "summary": {
+        "hit_at_1": 1.0,
+        "precision_at_5": 0.7333,
+        "recall_at_5": 0.925,
+        "mrr": 1.0,
+        "ndcg_at_5": 0.9501,
+        "avg_latency_ms": 712.64,
+        "p50_latency_ms": 760.72,
+        "p95_latency_ms": 899.6
+      },
+      "per_jd": [
+        {
+          "jd_id": "jd_senior_python_backend",
+          "title": "Senior Python Backend Engineer",
+          "top_3": [
+            "Ananya Sharma",
+            "John Doe",
+            "Marcus Wright"
+          ],
+          "hit_at_1": 1.0,
+          "precision_at_5": 0.6,
+          "recall_at_5": 0.75,
+          "mrr": 1.0,
+          "ndcg_at_5": 0.8319,
+          "latency_ms": 483.4,
+          "qualified_count": 32
+        },
+        {
+          "jd_id": "jd_ml_data_scientist",
+          "title": "Senior Machine Learning / AI Scientist",
+          "top_3": [
+            "Jane Smith",
+            "Rohan Mehta",
+            "Mei-Ling Zhao"
+          ],
+          "hit_at_1": 1.0,
+          "precision_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 754.71,
+          "qualified_count": 32
+        },
+        {
+          "jd_id": "jd_fullstack_engineer",
+          "title": "Full Stack Engineer (React & Backend)",
+          "top_3": [
+            "Diego Morales",
+            "Priya Nair",
+            "Hannah Lee"
+          ],
+          "hit_at_1": 1.0,
+          "precision_at_5": 0.8,
+          "recall_at_5": 0.8,
+          "mrr": 1.0,
+          "ndcg_at_5": 0.8688,
+          "latency_ms": 769.03,
+          "qualified_count": 32
+        },
+        {
+          "jd_id": "jd_devops_cloud_engineer",
+          "title": "Lead DevOps / Cloud Platform Engineer",
+          "top_3": [
+            "Vikram Desai",
+            "Michael Chen",
+            "Fatima Al-Mansoor"
+          ],
+          "hit_at_1": 1.0,
+          "precision_at_5": 0.8,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 558.87,
+          "qualified_count": 32
+        },
+        {
+          "jd_id": "jd_java_fintech_backend",
+          "title": "Java Backend Engineer (Fintech)",
+          "top_3": [
+            "David Kim",
+            "Karthik Rao",
+            "Sara Lindqvist"
+          ],
+          "hit_at_1": 1.0,
+          "precision_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 943.12,
+          "qualified_count": 32
+        },
+        {
+          "jd_id": "jd_qa_automation_engineer",
+          "title": "QA Automation Engineer (Python)",
+          "top_3": [
+            "Emily Brooks",
+            "Ananya Sharma",
+            "Nina Kovacs"
+          ],
+          "hit_at_1": 1.0,
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 766.72,
+          "qualified_count": 32
+        }
+      ]
+    },
+    "Keyword Only": {
+      "mode": "keyword",
+      "alpha": 0.6,
+      "use_filters": false,
+      "summary": {
+        "hit_at_1": 1.0,
+        "precision_at_5": 0.8,
+        "recall_at_5": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_5": 0.9971,
+        "avg_latency_ms": 533.35,
+        "p50_latency_ms": 514.72,
+        "p95_latency_ms": 730.8
+      },
+      "per_jd": [
+        {
+          "jd_id": "jd_senior_python_backend",
+          "title": "Senior Python Backend Engineer",
+          "top_3": [
+            "John Doe",
+            "Ananya Sharma",
+            "Marcus Wright"
+          ],
+          "hit_at_1": 1.0,
+          "precision_at_5": 0.8,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 0.9829,
+          "latency_ms": 475.69,
+          "qualified_count": 32
+        },
+        {
+          "jd_id": "jd_ml_data_scientist",
+          "title": "Senior Machine Learning / AI Scientist",
+          "top_3": [
+            "Rohan Mehta",
+            "Jane Smith",
+            "Mei-Ling Zhao"
+          ],
+          "hit_at_1": 1.0,
+          "precision_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 553.75,
+          "qualified_count": 32
+        },
+        {
+          "jd_id": "jd_fullstack_engineer",
+          "title": "Full Stack Engineer (React & Backend)",
+          "top_3": [
+            "Diego Morales",
+            "Priya Nair",
+            "Aisha Rahman"
+          ],
+          "hit_at_1": 1.0,
+          "precision_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 578.13,
+          "qualified_count": 32
+        },
+        {
+          "jd_id": "jd_devops_cloud_engineer",
+          "title": "Lead DevOps / Cloud Platform Engineer",
+          "top_3": [
+            "Vikram Desai",
+            "Michael Chen",
+            "Fatima Al-Mansoor"
+          ],
+          "hit_at_1": 1.0,
+          "precision_at_5": 0.8,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 397.8,
+          "qualified_count": 32
+        },
+        {
+          "jd_id": "jd_java_fintech_backend",
+          "title": "Java Backend Engineer (Fintech)",
+          "top_3": [
+            "David Kim",
+            "Karthik Rao",
+            "Giulia Ferrari"
+          ],
+          "hit_at_1": 1.0,
+          "precision_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 413.05,
+          "qualified_count": 32
+        },
+        {
+          "jd_id": "jd_qa_automation_engineer",
+          "title": "QA Automation Engineer (Python)",
+          "top_3": [
+            "Emily Brooks",
+            "Nina Kovacs",
+            "Marcus Wright"
+          ],
+          "hit_at_1": 1.0,
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 781.69,
+          "qualified_count": 32
+        }
+      ]
+    },
+    "Hybrid (a=0.6)": {
+      "mode": "hybrid",
+      "alpha": 0.6,
+      "use_filters": false,
+      "summary": {
+        "hit_at_1": 1.0,
+        "precision_at_5": 0.8,
+        "recall_at_5": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_5": 0.9971,
+        "avg_latency_ms": 562.18,
+        "p50_latency_ms": 553.75,
+        "p95_latency_ms": 635.56
+      },
+      "per_jd": [
+        {
+          "jd_id": "jd_senior_python_backend",
+          "title": "Senior Python Backend Engineer",
+          "top_3": [
+            "John Doe",
+            "Ananya Sharma",
+            "Marcus Wright"
+          ],
+          "hit_at_1": 1.0,
+          "precision_at_5": 0.8,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 0.9829,
+          "latency_ms": 572.98,
+          "qualified_count": 32
+        },
+        {
+          "jd_id": "jd_ml_data_scientist",
+          "title": "Senior Machine Learning / AI Scientist",
+          "top_3": [
+            "Rohan Mehta",
+            "Jane Smith",
+            "Mei-Ling Zhao"
+          ],
+          "hit_at_1": 1.0,
+          "precision_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 534.51,
+          "qualified_count": 32
+        },
+        {
+          "jd_id": "jd_fullstack_engineer",
+          "title": "Full Stack Engineer (React & Backend)",
+          "top_3": [
+            "Diego Morales",
+            "Priya Nair",
+            "Aisha Rahman"
+          ],
+          "hit_at_1": 1.0,
+          "precision_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 528.85,
+          "qualified_count": 32
+        },
+        {
+          "jd_id": "jd_devops_cloud_engineer",
+          "title": "Lead DevOps / Cloud Platform Engineer",
+          "top_3": [
+            "Vikram Desai",
+            "Michael Chen",
+            "Fatima Al-Mansoor"
+          ],
+          "hit_at_1": 1.0,
+          "precision_at_5": 0.8,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 628.72,
+          "qualified_count": 32
+        },
+        {
+          "jd_id": "jd_java_fintech_backend",
+          "title": "Java Backend Engineer (Fintech)",
+          "top_3": [
+            "David Kim",
+            "Karthik Rao",
+            "Giulia Ferrari"
+          ],
+          "hit_at_1": 1.0,
+          "precision_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 470.16,
+          "qualified_count": 32
+        },
+        {
+          "jd_id": "jd_qa_automation_engineer",
+          "title": "QA Automation Engineer (Python)",
+          "top_3": [
+            "Emily Brooks",
+            "Nina Kovacs",
+            "Marcus Wright"
+          ],
+          "hit_at_1": 1.0,
+          "precision_at_5": 0.2,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 637.84,
+          "qualified_count": 32
+        }
+      ]
+    },
+    "Hybrid + Filters": {
+      "mode": "hybrid",
+      "alpha": 0.6,
+      "use_filters": true,
+      "summary": {
+        "hit_at_1": 1.0,
+        "precision_at_5": 1.0,
+        "recall_at_5": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_5": 1.0,
+        "avg_latency_ms": 638.01,
+        "p50_latency_ms": 654.84,
+        "p95_latency_ms": 786.85
+      },
+      "per_jd": [
+        {
+          "jd_id": "jd_senior_python_backend",
+          "title": "Senior Python Backend Engineer",
+          "top_3": [
+            "John Doe",
+            "Ananya Sharma",
+            "Marcus Wright"
+          ],
+          "hit_at_1": 1.0,
+          "precision_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 615.61,
+          "qualified_count": 7
+        },
+        {
+          "jd_id": "jd_ml_data_scientist",
+          "title": "Senior Machine Learning / AI Scientist",
+          "top_3": [
+            "Jane Smith",
+            "Rohan Mehta",
+            "Mei-Ling Zhao"
+          ],
+          "hit_at_1": 1.0,
+          "precision_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 435.67,
+          "qualified_count": 5
+        },
+        {
+          "jd_id": "jd_fullstack_engineer",
+          "title": "Full Stack Engineer (React & Backend)",
+          "top_3": [
+            "Diego Morales",
+            "Priya Nair",
+            "Aisha Rahman"
+          ],
+          "hit_at_1": 1.0,
+          "precision_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 804.61,
+          "qualified_count": 7
+        },
+        {
+          "jd_id": "jd_devops_cloud_engineer",
+          "title": "Lead DevOps / Cloud Platform Engineer",
+          "top_3": [
+            "Vikram Desai",
+            "Michael Chen",
+            "Fatima Al-Mansoor"
+          ],
+          "hit_at_1": 1.0,
+          "precision_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 544.55,
+          "qualified_count": 6
+        },
+        {
+          "jd_id": "jd_java_fintech_backend",
+          "title": "Java Backend Engineer (Fintech)",
+          "top_3": [
+            "David Kim",
+            "Karthik Rao",
+            "Giulia Ferrari"
+          ],
+          "hit_at_1": 1.0,
+          "precision_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 694.06,
+          "qualified_count": 5
+        },
+        {
+          "jd_id": "jd_qa_automation_engineer",
+          "title": "QA Automation Engineer (Python)",
+          "top_3": [
+            "Emily Brooks",
+            "Marcus Wright",
+            "John Doe"
+          ],
+          "hit_at_1": 1.0,
+          "precision_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "mrr": 1.0,
+          "ndcg_at_5": 1.0,
+          "latency_ms": 733.55,
+          "qualified_count": 5
+        }
+      ]
+    }
+  }
+}

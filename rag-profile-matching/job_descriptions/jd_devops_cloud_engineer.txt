@@ -1,0 +1,10 @@
+Lead DevOps / Cloud Platform Engineer
+Requirements:
+- 5+ years of DevOps, SRE, or Cloud Infrastructure experience.
+- Deep expertise with Kubernetes, Terraform, Docker, and AWS (EKS, IAM, VPC).
+- Strong CI/CD automation using GitHub Actions or Jenkins, plus Helm and Linux.
+- Experience with Prometheus, Grafana observability, and Python/Bash scripting.
+
+Responsibilities:
+- Automate multi-region cloud infrastructure and container orchestration.
+- Improve deployment speed, reliability, security compliance, and cloud cost efficiency.

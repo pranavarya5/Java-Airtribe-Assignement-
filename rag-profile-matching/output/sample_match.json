@@ -1,0 +1,225 @@
+{
+  "job_description": "Senior Python Backend Engineer\nRequirements:\n- 5+ years of backend software engineering experience.\n- Strong proficiency in Python, FastAPI or Django, and designing scalable REST APIs.\n- Experience with PostgreSQL, Redis, Docker, and cloud deployment on AWS.\n- Familiarity with asynchronous workers, Kafka/RabbitMQ, and automated Pytest CI/CD.\n\nResponsibilities:\n- Architect high-availability Python microservices and data ingestion pipelines.\n- Optimize API latency, database indexing, and observability.\n- Mentor junior engineers and uphold clean code and testing standards.",
+  "top_matches": [
+    {
+      "candidate_name": "John Doe",
+      "resume_path": "resumes/resume_john_doe.pdf",
+      "match_score": 91,
+      "matched_skills": [
+        "AWS",
+        "Django",
+        "Docker",
+        "FastAPI",
+        "Kafka",
+        "PostgreSQL",
+        "Pytest",
+        "Python",
+        "REST API",
+        "Redis"
+      ],
+      "relevant_excerpts": [
+        "[Skills] - Languages: Python, SQL, Go, Bash - Frameworks: FastAPI, Django, Flask, SQLAlchemy, Pytest - Data & Cloud: PostgreSQL, Redis, Kafka, AWS, Docker, Kubernetes",
+        "[Experience] Senior Backend Engineer | CloudScale Inc. (2022 - Present) - Architected Python/FastAPI billing microservices handling 1.5M daily requests at 99.98% uptime. - Cut p95 latency from 420ms to 110ms using Redis caching and Postg..."
+      ],
+      "reasoning": "Matched across Skills, Experience, Summary section(s); covered 10/12 target skills (AWS, Django, Docker, FastAPI, Kafka, PostgreSQL); missing CI/CD, RabbitMQ; 7 yrs experience meets 5+ yrs requirement.",
+      "experience_years": 7.0,
+      "education": "B.S. in Computer Science, University of Texas at Austin (2019)",
+      "semantic_score": 85.2,
+      "keyword_score": 89.2,
+      "matched_sections": [
+        "Skills",
+        "Experience",
+        "Summary"
+      ]
+    },
+    {
+      "candidate_name": "Ananya Sharma",
+      "resume_path": "resumes/resume_ananya_sharma.docx",
+      "match_score": 90,
+      "matched_skills": [
+        "AWS",
+        "Django",
+        "Docker",
+        "FastAPI",
+        "PostgreSQL",
+        "Python",
+        "REST API",
+        "RabbitMQ",
+        "Redis"
+      ],
+      "relevant_excerpts": [
+        "[Skills] Languages | Python, SQL, TypeScript Backend | FastAPI, Django, Celery, GraphQL, REST API Infrastructure | PostgreSQL, Redis, RabbitMQ, AWS, Docker, Kubernetes",
+        "[Experience] Staff Backend Engineer | PulseGrid (2021 - Present) Designed async FastAPI ingestion services processing 10,000 events/sec backed by PostgreSQL and Redis. Reduced cloud compute costs by 32% through profiling, batching, and K..."
+      ],
+      "reasoning": "Matched across Skills, Experience, Summary section(s); covered 9/12 target skills (AWS, Django, Docker, FastAPI, PostgreSQL, Python); missing CI/CD, Kafka, Pytest; 8 yrs experience meets 5+ yrs requirement.",
+      "experience_years": 8.0,
+      "education": "M.Tech in Computer Science, IISc Bengaluru (2018)",
+      "semantic_score": 85.7,
+      "keyword_score": 83.8,
+      "matched_sections": [
+        "Skills",
+        "Experience",
+        "Summary"
+      ]
+    },
+    {
+      "candidate_name": "Marcus Wright",
+      "resume_path": "resumes/resume_marcus_wright.txt",
+      "match_score": 85,
+      "matched_skills": [
+        "AWS",
+        "Docker",
+        "FastAPI",
+        "PostgreSQL",
+        "Pytest",
+        "Python",
+        "REST API",
+        "Redis"
+      ],
+      "relevant_excerpts": [
+        "[Experience] Senior Backend Engineer | FreightLoop (2022 - Present) - Built real-time shipment tracking APIs in Python and FastAPI serving 400+ enterprise customers. - Automated deployment pipelines via GitHub Actions, Docker, and AWS La...",
+        "[Skills] - Languages: Python, SQL - Frameworks: FastAPI, Flask, SQLAlchemy, Pytest - Cloud & DB: PostgreSQL, MongoDB, Redis, AWS, Docker, Terraform"
+      ],
+      "reasoning": "Matched across Experience, Skills, Summary section(s); covered 8/12 target skills (AWS, Docker, FastAPI, PostgreSQL, Pytest, Python); missing CI/CD, Django, Kafka, RabbitMQ; 6 yrs experience meets 5+ yrs requirement.",
+      "experience_years": 6.0,
+      "education": "B.S. in Computer Science, University of Illinois Urbana-Champaign (2019)",
+      "semantic_score": 83.1,
+      "keyword_score": 78.3,
+      "matched_sections": [
+        "Experience",
+        "Skills",
+        "Summary"
+      ]
+    },
+    {
+      "candidate_name": "Priya Nair",
+      "resume_path": "resumes/resume_priya_nair.docx",
+      "match_score": 78,
+      "matched_skills": [
+        "AWS",
+        "Django",
+        "Docker",
+        "FastAPI",
+        "PostgreSQL",
+        "Python",
+        "REST API",
+        "Redis"
+      ],
+      "relevant_excerpts": [
+        "[Skills] Languages | Python, TypeScript, JavaScript, SQL Backend | Django, FastAPI, Celery, REST API, PostgreSQL, Redis Frontend | React, Next.js, Tailwind CSS, Redux Cloud | AWS, Docker, Kubernetes, GitHub Actions",
+        "[Experience] Senior Full Stack Engineer | OrbitWork (2022 - Present) Built real-time collaboration modules with Django Channels, Redis, React, and TypeScript. Maintained Python REST APIs and automated container builds with Docker and Git..."
+      ],
+      "reasoning": "Matched across Skills, Experience, Summary section(s); covered 8/12 target skills (AWS, Django, Docker, FastAPI, PostgreSQL, Python); missing CI/CD, Kafka, Pytest, RabbitMQ; 6 yrs experience meets 5+ yrs requirement.",
+      "experience_years": 6.0,
+      "education": "B.S. in Software Engineering, San Jose State University (2019)",
+      "semantic_score": 72.1,
+      "keyword_score": 78.3,
+      "matched_sections": [
+        "Skills",
+        "Experience",
+        "Summary"
+      ]
+    },
+    {
+      "candidate_name": "Diego Morales",
+      "resume_path": "resumes/resume_diego_morales.txt",
+      "match_score": 68,
+      "matched_skills": [
+        "AWS",
+        "Docker",
+        "FastAPI",
+        "PostgreSQL",
+        "Python"
+      ],
+      "relevant_excerpts": [
+        "[Skills] - Languages: TypeScript, JavaScript, Python, SQL - Frontend: React, Next.js, GraphQL, Tailwind CSS - Backend & Cloud: Node.js, FastAPI, PostgreSQL, MongoDB, Docker, AWS",
+        "[Experience] Lead Full Stack Engineer | TaskBridge (2021 - Present) - Architected micro-frontends in React and backend services in Node.js and FastAPI. - Mentored a team of 6 developers and cut deployment cycle time in half. Full Stack D..."
+      ],
+      "reasoning": "Matched across Skills, Experience, Summary section(s); covered 5/12 target skills (AWS, Docker, FastAPI, PostgreSQL, Python); missing CI/CD, Django, Kafka, Pytest; 7 yrs experience meets 5+ yrs requirement.",
+      "experience_years": 7.0,
+      "education": "B.S. in Computer Science, UT Dallas (2018)",
+      "semantic_score": 64.3,
+      "keyword_score": 62.1,
+      "matched_sections": [
+        "Skills",
+        "Experience",
+        "Summary"
+      ]
+    },
+    {
+      "candidate_name": "Kevin Okafor",
+      "resume_path": "resumes/resume_kevin_okafor.txt",
+      "match_score": 57,
+      "matched_skills": [
+        "AWS",
+        "Docker",
+        "FastAPI",
+        "Python"
+      ],
+      "relevant_excerpts": [
+        "[Skills] - Languages: Python, C++, SQL - ML: Machine Learning, Deep Learning, PyTorch, TensorFlow, Computer Vision - MLOps: Docker, Kubernetes, MLflow, FastAPI, GCP, AWS",
+        "[Experience] ML Engineer | VisionFleet (2021 - Present) - Deployed real-time object detection models using PyTorch, ONNX Runtime, and FastAPI. - Managed GPU training clusters on Kubernetes with automated MLflow model registries. Junior M..."
+      ],
+      "reasoning": "Matched across Skills, Experience, Summary section(s); covered 4/12 target skills (AWS, Docker, FastAPI, Python); missing CI/CD, Django, Kafka, PostgreSQL; 5 yrs experience meets 5+ yrs requirement.",
+      "experience_years": 5.0,
+      "education": "M.Sc. in Artificial Intelligence, University of Toronto (2020)",
+      "semantic_score": 52.1,
+      "keyword_score": 56.7,
+      "matched_sections": [
+        "Skills",
+        "Experience",
+        "Summary"
+      ]
+    },
+    {
+      "candidate_name": "Rohan Mehta",
+      "resume_path": "resumes/resume_rohan_mehta.docx",
+      "match_score": 51,
+      "matched_skills": [
+        "AWS",
+        "Docker",
+        "FastAPI",
+        "Python"
+      ],
+      "relevant_excerpts": [
+        "[Skills] Languages | Python, SQL AI & ML | Machine Learning, Deep Learning, PyTorch, TensorFlow, NLP, LLM, RAG, Scikit-learn, Hugging Face Platforms | ChromaDB, Vector Databases, FastAPI, Docker, AWS, MLflow",
+        "[Summary] Applied AI scientist with 7 years of experience in Machine Learning, deep learning, NLP, semantic search, and LLM evaluation pipelines using Python and PyTorch."
+      ],
+      "reasoning": "Matched across Skills, Summary, Experience section(s); covered 4/12 target skills (AWS, Docker, FastAPI, Python); missing CI/CD, Django, Kafka, PostgreSQL; 7 yrs experience meets 5+ yrs requirement.",
+      "experience_years": 7.0,
+      "education": "Ph.D. in Machine Learning, Carnegie Mellon University (2019)",
+      "semantic_score": 39.5,
+      "keyword_score": 56.7,
+      "matched_sections": [
+        "Skills",
+        "Summary",
+        "Experience"
+      ]
+    }
+  ],
+  "filters_applied": {
+    "mode": "hybrid",
+    "alpha": 0.6,
+    "min_experience_years": 5.0,
+    "must_have_skills": [
+      "FastAPI",
+      "Python"
+    ],
+    "jd_extracted_skills": [
+      "AWS",
+      "CI/CD",
+      "Django",
+      "Docker",
+      "FastAPI",
+      "Kafka",
+      "PostgreSQL",
+      "Pytest",
+      "Python",
+      "REST API",
+      "RabbitMQ",
+      "Redis"
+    ]
+  },
+  "total_qualified_candidates": 7,
+  "latency_ms": 621.26
+}

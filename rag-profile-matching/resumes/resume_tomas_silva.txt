@@ -1,0 +1,19 @@
+Tomas Silva
+Junior Python Developer
+Email: tomas.silva@example.com | Location: Lisbon, Portugal | Experience: 2 years
+
+PROFESSIONAL SUMMARY
+Enthusiastic junior backend engineer with 2 years of experience building Flask and FastAPI endpoints, writing unit tests, and working with PostgreSQL and Docker.
+
+TECHNICAL SKILLS
+- Languages: Python, SQL, HTML
+- Frameworks: FastAPI, Flask, Pytest
+- Tools: PostgreSQL, Docker, Git
+
+WORK EXPERIENCE
+Junior Backend Developer | WaveApps (2024 - Present)
+- Implemented CRUD REST APIs in FastAPI with Pydantic validation and Pytest coverage.
+- Assisted senior engineers with Docker Compose local environments and bug fixes.
+
+EDUCATION
+B.Sc. in Computer Science, University of Lisbon (2024)

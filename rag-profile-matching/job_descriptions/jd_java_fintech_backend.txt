@@ -1,0 +1,10 @@
+Java Backend Engineer (Fintech)
+Requirements:
+- 3+ years of production Java backend development experience.
+- Expertise in Spring Boot, Spring Security, Hibernate, and REST microservices.
+- Experience with Apache Kafka event streaming, PostgreSQL/MySQL, and Redis.
+- Familiarity with JUnit testing, Docker, and Kubernetes deployments.
+
+Responsibilities:
+- Build reliable, high-throughput payment and ledger microservices.
+- Ensure idempotency, transactional consistency, and automated integration testing.

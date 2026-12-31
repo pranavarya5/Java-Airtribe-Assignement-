@@ -1,0 +1,17 @@
+Omar Hassan
+Junior Data Scientist
+Email: omar.hassan@example.com | Location: Dubai, UAE | Experience: 2 years
+
+PROFESSIONAL SUMMARY
+Early-career data scientist with 2 years of experience in Python data analysis, SQL dashboards, and introductory Machine Learning classification models.
+
+TECHNICAL SKILLS
+- Languages: Python, SQL
+- Data & ML: Pandas, NumPy, Scikit-learn, Machine Learning, Tableau
+
+WORK EXPERIENCE
+Junior Data Scientist | GulfCommerce (2024 - Present)
+- Built customer segmentation models with Scikit-learn and automated weekly SQL reports.
+
+EDUCATION
+B.S. in Data Science, American University of Sharjah (2024)

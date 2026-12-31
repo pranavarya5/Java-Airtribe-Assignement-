@@ -1,0 +1,22 @@
+Kevin Okafor
+Machine Learning Engineer (Computer Vision & MLOps)
+Email: kevin.okafor@example.com | Location: Toronto, Canada | Experience: 5 years
+
+PROFESSIONAL SUMMARY
+ML engineer with 5 years of experience building computer vision and deep learning pipelines, GPU inference services, and automated MLOps workflows in Python and PyTorch.
+
+TECHNICAL SKILLS
+- Languages: Python, C++, SQL
+- ML: Machine Learning, Deep Learning, PyTorch, TensorFlow, Computer Vision
+- MLOps: Docker, Kubernetes, MLflow, FastAPI, GCP, AWS
+
+WORK EXPERIENCE
+ML Engineer | VisionFleet (2021 - Present)
+- Deployed real-time object detection models using PyTorch, ONNX Runtime, and FastAPI.
+- Managed GPU training clusters on Kubernetes with automated MLflow model registries.
+
+Junior ML Engineer | SnapMetrics (2020 - 2021)
+- Built image tagging pipelines and evaluation harnesses in Python.
+
+EDUCATION
+M.Sc. in Artificial Intelligence, University of Toronto (2020)

@@ -1,0 +1,10 @@
+QA Automation Engineer
+Requirements:
+- 2+ years of software QA automation experience.
+- Strong scripting in Python and experience with Pytest, Playwright, or Selenium.
+- Experience in API testing (Postman/REST), CI/CD integration (GitHub Actions), and Jira.
+- Understanding of regression testing, Docker, and SQL verification.
+
+Responsibilities:
+- Design and maintain reliable end-to-end UI and REST API automation suites.
+- Reduce flaky tests and speed up continuous integration feedback loops.

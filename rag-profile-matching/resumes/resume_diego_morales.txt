@@ -1,0 +1,22 @@
+Diego Morales
+Senior Full Stack Engineer
+Email: diego.morales@example.com | Location: Austin, TX | Experience: 7 years
+
+PROFESSIONAL SUMMARY
+Senior full stack engineer with 7 years of experience leading React, Node.js, TypeScript, Python, and AWS architecture for B2B SaaS products.
+
+TECHNICAL SKILLS
+- Languages: TypeScript, JavaScript, Python, SQL
+- Frontend: React, Next.js, GraphQL, Tailwind CSS
+- Backend & Cloud: Node.js, FastAPI, PostgreSQL, MongoDB, Docker, AWS
+
+WORK EXPERIENCE
+Lead Full Stack Engineer | TaskBridge (2021 - Present)
+- Architected micro-frontends in React and backend services in Node.js and FastAPI.
+- Mentored a team of 6 developers and cut deployment cycle time in half.
+
+Full Stack Developer | LoopCRM (2018 - 2021)
+- Built customer messaging apps using React, WebSockets, PostgreSQL, and AWS.
+
+EDUCATION
+B.S. in Computer Science, UT Dallas (2018)

@@ -1,0 +1,98 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 1183 >>
+stream
+BT
+50 755 Td
+/F2 12 Tf
+(Hannah Lee) Tj
+0 -15 Td
+/F2 11 Tf
+(Full Stack Developer) Tj
+0 -15 Td
+/F1 10 Tf
+(Email: hannah.lee@example.com | Location: Los Angeles, CA | Experience: 3 years) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F2 11 Tf
+(PROFESSIONAL SUMMARY) Tj
+0 -15 Td
+/F1 10 Tf
+(Full stack developer with 3 years of experience creating interactive React frontends) Tj
+0 -15 Td
+/F1 10 Tf
+(and Node.js/PostgreSQL REST APIs with Dockerized deployments.) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F2 11 Tf
+(TECHNICAL SKILLS) Tj
+0 -15 Td
+/F1 10 Tf
+(- Languages: JavaScript, TypeScript, SQL) Tj
+0 -15 Td
+/F1 10 Tf
+(- Frontend: React, Redux, Tailwind CSS, Jest) Tj
+0 -15 Td
+/F1 10 Tf
+(- Backend: Node.js, Express, REST API, PostgreSQL, Docker) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F2 11 Tf
+(WORK EXPERIENCE) Tj
+0 -15 Td
+/F2 11 Tf
+(Full Stack Developer | StudioSync \(2023 - Present\)) Tj
+0 -15 Td
+/F1 10 Tf
+(- Built media asset management views in React and Node.js REST APIs.) Tj
+0 -15 Td
+/F1 10 Tf
+(- Wrote automated frontend and API integration tests with Jest.) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F2 11 Tf
+(EDUCATION) Tj
+0 -15 Td
+/F1 10 Tf
+(B.S. in Computer Science, UCLA \(2022\)) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000001501 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+1637
+%%EOF

@@ -1,0 +1,22 @@
+Vikram Desai
+Senior DevOps Engineer
+Email: vikram.desai@example.com | Location: Pune, India | Experience: 5 years
+
+PROFESSIONAL SUMMARY
+DevOps engineer with 5 years of experience scaling Docker and Kubernetes clusters on AWS, automating Terraform infrastructure, and streamlining Jenkins/GitHub Actions pipelines.
+
+TECHNICAL SKILLS
+- Cloud: AWS, Azure
+- DevOps: Kubernetes, Terraform, Docker, Jenkins, GitHub Actions, CI/CD, Ansible
+- Scripting: Python, Bash, Prometheus, Grafana, Linux
+
+WORK EXPERIENCE
+Senior DevOps Engineer | FleetOps (2022 - Present)
+- Designed reusable Terraform modules and Helm charts for 30+ microservices on AWS EKS.
+- Reduced release pipeline runtime from 45 minutes to 9 minutes using parallel CI/CD.
+
+DevOps Engineer | SoftBridge (2020 - 2022)
+- Configured Prometheus/Grafana alerting and automated backups on AWS RDS.
+
+EDUCATION
+B.Tech in Computer Engineering, COEP Pune (2020)

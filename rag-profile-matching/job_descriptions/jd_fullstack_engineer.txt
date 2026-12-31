@@ -1,0 +1,10 @@
+Full Stack Engineer
+Requirements:
+- 3+ years of full stack web development experience.
+- Proficiency with React, TypeScript, Next.js, and responsive UI styling (Tailwind CSS).
+- Backend API experience using Python (FastAPI/Django) or Node.js with PostgreSQL.
+- Familiarity with Docker, REST/GraphQL APIs, and automated testing.
+
+Responsibilities:
+- Build end-to-end customer-facing SaaS features from database schema to polished UI.
+- Collaborate with product managers and designers to iterate quickly on user feedback.

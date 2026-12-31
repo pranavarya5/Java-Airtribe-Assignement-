@@ -1,0 +1,26 @@
+Emily Brooks
+QA Automation Engineer
+Email: emily.brooks@example.com | Phone: +1-555-0108 | Boston, MA
+
+PROFESSIONAL SUMMARY
+Detail-oriented QA automation engineer with 3+ years of experience building reliable
+end-to-end, API, and regression test suites using Python, Playwright, and Selenium.
+
+TECHNICAL SKILLS
+- Languages: Python, JavaScript, SQL
+- Automation: Playwright, Selenium WebDriver, Pytest, Postman, Newman
+- CI/CD & Tools: GitHub Actions, Jenkins, Jira, Docker, Allure Reports
+- Testing Types: Functional, API, Regression, Smoke, Performance Basics
+
+WORK EXPERIENCE
+QA Automation Engineer | HarborCloud Software (2023 - Present)
+- Engineered a Python and Pytest API test suite covering 240+ REST endpoints.
+- Migrated flaky UI tests from Selenium to Playwright, cutting CI execution time by 55%.
+- Triaged production defects with engineering teams and tracked quality metrics in Jira.
+
+Junior QA Engineer | CivicTech Solutions (2021 - 2023)
+- Executed regression test plans and automated smoke tests for bi-weekly SaaS releases.
+- Built Postman collections integrated into GitHub Actions pull request checks.
+
+EDUCATION
+B.S. in Information Systems, Northeastern University (2021)

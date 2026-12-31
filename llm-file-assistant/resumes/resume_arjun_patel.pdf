@@ -1,0 +1,122 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 1744 >>
+stream
+BT
+50 755 Td
+/F2 12 Tf
+(Arjun Patel) Tj
+0 -15 Td
+/F2 11 Tf
+(Senior Frontend Engineer) Tj
+0 -15 Td
+/F1 10 Tf
+(Email: arjun.patel@example.com | Phone: +1-555-0103 | Bengaluru, India) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F2 11 Tf
+(PROFESSIONAL SUMMARY) Tj
+0 -15 Td
+/F1 10 Tf
+(Frontend engineer with 4+ years of experience crafting accessible, high-performance) Tj
+0 -15 Td
+/F1 10 Tf
+(web applications in React, TypeScript, and Next.js.) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F2 11 Tf
+(SKILLS) Tj
+0 -15 Td
+/F1 10 Tf
+(- Languages: TypeScript, JavaScript \(ES2023\), HTML5, CSS3) Tj
+0 -15 Td
+/F1 10 Tf
+(- Frameworks: React 19, Next.js, Redux Toolkit, Tailwind CSS) Tj
+0 -15 Td
+/F1 10 Tf
+(- APIs & Testing: GraphQL, REST, Jest, React Testing Library, Cypress) Tj
+0 -15 Td
+/F1 10 Tf
+(- Tooling: Vite, Webpack, Storybook, Figma, Vercel) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F2 11 Tf
+(EXPERIENCE) Tj
+0 -15 Td
+/F2 11 Tf
+(Senior Frontend Engineer | PixelForge Studio \(2023 - Present\)) Tj
+0 -15 Td
+/F1 10 Tf
+(- Led migration from legacy SPA to Next.js App Router, improving Lighthouse score from) Tj
+0 -15 Td
+/F1 10 Tf
+(  64 to 96.) Tj
+0 -15 Td
+/F1 10 Tf
+(- Built a reusable accessible component library adopted across 6 internal product) Tj
+0 -15 Td
+/F1 10 Tf
+(  teams.) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F2 11 Tf
+(Frontend Developer | CartWave Commerce \(2021 - 2023\)) Tj
+0 -15 Td
+/F1 10 Tf
+(- Implemented checkout flows in React and TypeScript serving 250K monthly active) Tj
+0 -15 Td
+/F1 10 Tf
+(  users.) Tj
+0 -15 Td
+/F1 10 Tf
+(- Reduced bundle size by 41% through code splitting and lazy loading.) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F2 11 Tf
+(EDUCATION) Tj
+0 -15 Td
+/F1 10 Tf
+(B.Tech in Information Technology, NIT Surathkal \(2021\)) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000002062 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2198
+%%EOF

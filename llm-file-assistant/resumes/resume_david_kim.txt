@@ -1,0 +1,26 @@
+David Kim
+Java Backend Engineer
+Email: david.kim@example.com | Phone: +1-555-0107 | New York, NY
+
+PROFESSIONAL SUMMARY
+Backend software engineer with 4 years of experience designing high-throughput
+distributed services in Java, Spring Boot, and Apache Kafka for fintech products.
+
+TECHNICAL SKILLS
+- Languages: Java 21, SQL, Kotlin
+- Frameworks: Spring Boot, Spring Security, Hibernate/JPA, JUnit 5
+- Messaging & Databases: Apache Kafka, PostgreSQL, MySQL, MongoDB
+- DevOps: Docker, Kubernetes, Jenkins, AWS, Maven
+
+WORK EXPERIENCE
+Software Engineer II | MetroBank Digital (2022 - Present)
+- Developed payment ledger microservices in Java and Spring Boot handling 800 TPS.
+- Implemented idempotent Kafka consumers eliminating duplicate settlement events.
+- Increased unit and integration test coverage from 58% to 89% with JUnit and Testcontainers.
+
+Associate Software Engineer | LedgerCore (2020 - 2022)
+- Built REST endpoints and role-based authentication using Spring Security and JWT.
+- Optimized slow MySQL reporting queries, reducing execution time by 70%.
+
+EDUCATION
+B.S. in Computer Science, New York University (2020)

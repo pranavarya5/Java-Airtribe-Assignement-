@@ -1,0 +1,116 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 1675 >>
+stream
+BT
+50 755 Td
+/F2 12 Tf
+(Jane Smith) Tj
+0 -15 Td
+/F2 11 Tf
+(Data Scientist & Machine Learning Engineer) Tj
+0 -15 Td
+/F1 10 Tf
+(Email: jane.smith@example.com | Phone: +1-555-0102 | Seattle, WA) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F2 11 Tf
+(PROFESSIONAL SUMMARY) Tj
+0 -15 Td
+/F1 10 Tf
+(Data scientist with 5 years of experience applying Python, NLP, and deep learning to) Tj
+0 -15 Td
+/F1 10 Tf
+(customer retention, fraud detection, and recommendation systems.) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F2 11 Tf
+(SKILLS) Tj
+0 -15 Td
+/F1 10 Tf
+(- Languages: Python, SQL, R) Tj
+0 -15 Td
+/F1 10 Tf
+(- ML/NLP: PyTorch, Scikit-learn, XGBoost, Hugging Face Transformers, LangChain) Tj
+0 -15 Td
+/F1 10 Tf
+(- Data Platforms: Pandas, NumPy, Apache Spark, Snowflake, MLflow) Tj
+0 -15 Td
+/F1 10 Tf
+(- Visualization: Matplotlib, Plotly, Tableau) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F2 11 Tf
+(EXPERIENCE) Tj
+0 -15 Td
+/F2 11 Tf
+(Senior Data Scientist | NorthStar Retail \(2023 - Present\)) Tj
+0 -15 Td
+/F1 10 Tf
+(- Deployed a Python churn-prediction model that reduced annual subscriber attrition by) Tj
+0 -15 Td
+/F1 10 Tf
+(  14%.) Tj
+0 -15 Td
+/F1 10 Tf
+(- Built an LLM-powered support ticket classifier using embeddings and RAG pipelines.) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F2 11 Tf
+(Machine Learning Engineer | Veridian Health \(2021 - 2023\)) Tj
+0 -15 Td
+/F1 10 Tf
+(- Developed clinical text extraction models in PyTorch with 93% F1 score.) Tj
+0 -15 Td
+/F1 10 Tf
+(- Automated model training and evaluation workflows with MLflow and Docker.) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F2 11 Tf
+(EDUCATION) Tj
+0 -15 Td
+/F1 10 Tf
+(M.S. in Data Science, University of Washington \(2020\)) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000001993 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2129
+%%EOF
